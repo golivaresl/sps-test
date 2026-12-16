@@ -1,1 +1,1 @@
-pastor = $20
+pastor = $30
